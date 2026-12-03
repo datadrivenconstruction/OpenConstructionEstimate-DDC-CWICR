@@ -1463,13 +1463,15 @@ AI 助手可以帮助您：
 
 ## 许可证 - CC BY-NC 4.0
 
+SaaS、API、OEM、转售及商业性公开数据需要付费许可：info@datadrivenconstruction.io。代码采用 Apache-2.0。以英文 [LICENSE](./LICENSE) 为准。
+
 整个仓库基于 [**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**](https://creativecommons.org/licenses/by-nc/4.0/) 许可。
 
 ### 您可以做什么
 
 | | |
 |---|---|
-| **商业使用** | 创建产品、SaaS、应用程序、API - 免费，无需请求许可 |
+| **自己的造价估算** | 可免费用于自己的造价估算，包括收费项目：[ADDITIONAL-PERMISSION.md](./ADDITIONAL-PERMISSION.md) |
 | **复制和分发** | 以任何格式分享数据 |
 | **修改和改编** | 转换、补充、创建衍生作品 |
 | **用于 AI/ML** | 模型训练、RAG 管道、嵌入 |
@@ -1501,7 +1503,6 @@ Licensed under CC BY-NC 4.0
 | **Web 应用（页脚或"关于"）** | `建筑成本数据 © Artem Boiko / DataDrivenConstruction - CC BY-NC 4.0` |
 | **学术论文** | `Boiko, A. (2025). DDC CWICR - Construction Work Items, Costs & Resources. DataDrivenConstruction.` |
 | **移动端 / 桌面应用** | "关于"界面：`数据：DDC CWICR by DataDrivenConstruction (CC BY-NC 4.0)` |
-| **API / SaaS** | API 文档：`由 DDC CWICR (CC BY-NC 4.0) 提供 - datadrivenconstruction.io` |
 
 ## 支持项目
 

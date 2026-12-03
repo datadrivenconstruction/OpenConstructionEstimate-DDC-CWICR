@@ -9,7 +9,8 @@ LICENSING OVERVIEW
 
 See ./LICENSE for the dual-license manifest. Summary:
 
-  * DATA  (CSV / XLSX / Parquet / Qdrant)  ->  CC BY-NC 4.0
+  * DATA  (CSV / XLSX / Parquet / Qdrant)  ->  CC BY-NC 4.0 plus
+           ADDITIONAL-PERMISSION.md (free for your own estimates)
   * CODE  (workflows / scripts / AI instr.) ->  Apache-2.0
   * DOCS  (*.md in all languages)          ->  CC BY-NC 4.0
   * PDF book (long-form authored text)     ->  All Rights Reserved
@@ -37,20 +38,9 @@ by Zenodo, Zotero, cffconvert, and similar tools.
 LANGUAGE COVERAGE
 ================================================================
 
-The dataset is delivered in 11 language / region tracks, each in
-its own directory:
-
-  AR___DDC_CWICR/   Arabic (Dubai reference region)
-  DE___DDC_CWICR/   German
-  EN___DDC_CWICR/   English (Toronto reference region)
-  ES___DDC_CWICR/   Spanish
-  FR___DDC_CWICR/   French
-  HI___DDC_CWICR/   Hindi
-  PT___DDC_CWICR/   Portuguese
-  RU___DDC_CWICR/   Russian
-  UK___DDC_CWICR/   Ukrainian
-  US___DDC_CWICR/   English (US reference region)
-  ZH___DDC_CWICR/   Chinese
+The dataset consists of the CIS base (CIS-Russia-GESN-FER-TER/,
+30 editions) and eight national bases. Each base has its own directory;
+see the directory listing for the languages and markets.
 
 The "0_Workflow and Pipelines CWICR/" directory contains the
 Apache-2.0 licensed adapter scripts (n8n workflows, Python, R,

@@ -1463,13 +1463,15 @@ Assistentes AI podem ajudá-lo a:
 
 ## Licença - CC BY-NC 4.0
 
+SaaS, API, OEM, revenda e publicação comercial dos dados exigem licença paga: info@datadrivenconstruction.io. O código está sob Apache-2.0. Prevalece a [LICENSE](./LICENSE) em inglês.
+
 Todo o repositório está licenciado sob [**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**](https://creativecommons.org/licenses/by-nc/4.0/).
 
 ### O que PODE fazer
 
 | | |
 |---|---|
-| **Uso comercial** | Crie produtos, SaaS, aplicativos, APIs - gratuitamente, sem pedir permissão |
+| **Orçamentos próprios** | Faça seus próprios orçamentos de graça, inclusive para trabalhos pagos: [ADDITIONAL-PERMISSION.md](./ADDITIONAL-PERMISSION.md) |
 | **Copiar e distribuir** | Compartilhe os dados em qualquer formato |
 | **Modificar e adaptar** | Transforme, complemente, crie obras derivadas |
 | **Usar para AI/ML** | Treinamento de modelos, pipelines RAG, embeddings |
@@ -1501,7 +1503,6 @@ Licensed under CC BY-NC 4.0
 | **Aplicação web (rodapé ou "Sobre")** | `Dados de custos de construção © Artem Boiko / DataDrivenConstruction - CC BY-NC 4.0` |
 | **Artigo científico** | `Boiko, A. (2025). DDC CWICR - Construction Work Items, Costs & Resources. DataDrivenConstruction.` |
 | **Aplicativo móvel / desktop** | Tela "Sobre": `Dados: DDC CWICR by DataDrivenConstruction (CC BY-NC 4.0)` |
-| **API / SaaS** | Documentação API: `Fornecido por DDC CWICR (CC BY-NC 4.0) - datadrivenconstruction.io` |
 
 ## Apoie o Projeto
 

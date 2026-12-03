@@ -1787,14 +1787,16 @@ and the EU sui generis database-right notice, and
 
 | Content | Licence | Canonical text |
 |---|---|---|
-| **Data** (CSV, XLSX, Parquet, Qdrant snapshots across the CIS base and the national bases) | **CC BY-NC 4.0** plus a DDC commercial licence | [LICENSE-DATA.txt](./LICENSE-DATA.txt) |
+| **Data** (CSV, XLSX, Parquet, Qdrant snapshots across the CIS base and the national bases) | **CC BY-NC 4.0** plus a free permission for your own estimates; DDC commercial licence for other uses | [LICENSE-DATA.txt](./LICENSE-DATA.txt), [ADDITIONAL-PERMISSION.md](./ADDITIONAL-PERMISSION.md) |
 | **Code** (n8n workflows, AI agent instructions, Python / JS / R / Rust / shell adapter scripts, Dockerfiles) | **Apache-2.0** | [LICENSE-CODE.txt](./LICENSE-CODE.txt) |
 | **Documentation** (`*.md` in all languages) | **CC BY-NC 4.0** | [LICENSE-DATA.txt](./LICENSE-DATA.txt) |
 | **PDF book** | **All Rights Reserved**, personal reading only | - |
 
 The DATA is free for non-commercial use (research, teaching, evaluation, personal
-and non-profit) with attribution. Any commercial use requires a separate DDC
-commercial licence, see below.
+and non-profit) with attribution. You may also use it free of charge for your own
+cost estimates, including paid work for clients, under the
+[additional permission](./ADDITIONAL-PERMISSION.md). Any other commercial use
+requires a separate DDC commercial licence, see below.
 
 Note on earlier releases: the CIS base was previously published under CC BY 4.0.
 Creative Commons licences are irrevocable, so copies distributed under CC BY 4.0
@@ -1823,7 +1825,7 @@ addition to the DDC attribution below.
 | | |
 |---|---|
 | Give attribution | Credit the source in every use, and keep the per-source attributions in each folder PROVENANCE.md |
-| NonCommercial | No commercial use without a DDC commercial licence |
+| NonCommercial | No commercial use without a DDC commercial licence, except your own estimates ([permission](./ADDITIONAL-PERMISSION.md)) |
 | Indicate changes | If you modified the data, state what was changed |
 | Keep the licence | Include a link to CC BY-NC 4.0 when redistributing |
 
@@ -1841,10 +1843,10 @@ A machine-readable citation is provided in
 
 ### Commercial licensing
 
-CC BY-NC 4.0 does not permit commercial use of the DATA. Any use in or for a
-commercial product, service, or paid engagement requires a separate commercial
-licence from DataDrivenConstruction. Free for academia, non-profits, open-source
-and evaluation use.
+Your own cost estimates are free under the
+[additional permission](./ADDITIONAL-PERMISSION.md), including paid work for clients.
+A commercial licence is needed for hosted services for third parties, OEM or white
+label, resale, and publication of the DATA.
 
 Contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
 

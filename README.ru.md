@@ -1092,13 +1092,15 @@ DDC CWICR - это бесплатный и открытый проект. При
 
 ## Лицензия - CC BY-NC 4.0
 
+Для SaaS, API, OEM, перепродажи и публикации данных в коммерческих целях нужна платная лицензия: info@datadrivenconstruction.io. Код распространяется под Apache-2.0. Решающее значение имеет английский [LICENSE](./LICENSE).
+
 Весь репозиторий лицензирован по [**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**](https://creativecommons.org/licenses/by-nc/4.0/).
 
 ### Что МОЖНО делать
 
 | | |
 |---|---|
-| **Коммерческое использование** | Создавайте продукты, SaaS, приложения, API - бесплатно, без запроса разрешения |
+| **Собственные сметы** | Считайте свои сметы бесплатно, в том числе для платных заказов: [ADDITIONAL-PERMISSION.md](./ADDITIONAL-PERMISSION.md) |
 | **Копировать и распространять** | Делитесь данными в любом формате |
 | **Изменять и адаптировать** | Трансформируйте, дополняйте, создавайте производные работы |
 | **Использовать для AI/ML** | Обучение моделей, RAG-пайплайны, эмбеддинги |
@@ -1130,7 +1132,6 @@ Licensed under CC BY-NC 4.0
 | **Веб-приложение (подвал или "О проекте")** | `Данные о стоимости строительства © Artem Boiko / DataDrivenConstruction - CC BY-NC 4.0` |
 | **Научная статья** | `Boiko, A. (2025). DDC CWICR - Construction Work Items, Costs & Resources. DataDrivenConstruction.` |
 | **Мобильное / десктопное приложение** | Экран "О приложении": `Данные: DDC CWICR by DataDrivenConstruction (CC BY-NC 4.0)` |
-| **API / SaaS** | Документация API: `Данные предоставлены DDC CWICR (CC BY-NC 4.0) - datadrivenconstruction.io` |
 
 ## Поддержать проект
 

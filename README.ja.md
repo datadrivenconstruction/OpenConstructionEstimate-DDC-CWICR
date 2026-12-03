@@ -1463,13 +1463,15 @@ AIアシスタントは以下をサポートします：
 
 ## ライセンス - CC BY-NC 4.0
 
+SaaS、API、OEM、再販、データの商業的な公開には有償ライセンスが必要です: info@datadrivenconstruction.io。コードは Apache-2.0 です。英語版の [LICENSE](./LICENSE) が優先します。
+
 リポジトリ全体は [**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**](https://creativecommons.org/licenses/by-nc/4.0/) の下でライセンスされています。
 
 ### できること
 
 | | |
 |---|---|
-| **商用利用** | 製品、SaaS、アプリ、APIを作成 - 無料、許可不要 |
+| **自社の見積り** | 有償業務を含め、自社の見積りに無料で利用できます: [ADDITIONAL-PERMISSION.md](./ADDITIONAL-PERMISSION.md) |
 | **コピーと配布** | 任意の形式でデータを共有 |
 | **変更と適応** | 変換、追加、派生作品の作成 |
 | **AI/MLでの利用** | モデルトレーニング、RAGパイプライン、エンベディング |
@@ -1501,7 +1503,6 @@ Licensed under CC BY-NC 4.0
 | **Webアプリ（フッターまたは「概要」）** | `建設コストデータ © Artem Boiko / DataDrivenConstruction - CC BY-NC 4.0` |
 | **学術論文** | `Boiko, A. (2025). DDC CWICR - Construction Work Items, Costs & Resources. DataDrivenConstruction.` |
 | **モバイル / デスクトップアプリ** | 「概要」画面: `データ: DDC CWICR by DataDrivenConstruction (CC BY-NC 4.0)` |
-| **API / SaaS** | APIドキュメント: `Powered by DDC CWICR (CC BY-NC 4.0) - datadrivenconstruction.io` |
 
 ## プロジェクトを支援する
 

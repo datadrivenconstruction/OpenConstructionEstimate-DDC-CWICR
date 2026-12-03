@@ -1276,13 +1276,15 @@ DDC CWICR مشروع مجاني ومفتوح المصدر مكرس لجعل صن
 
 ## الترخيص - CC BY-NC 4.0
 
+تتطلب خدمات SaaS وAPI وOEM وإعادة البيع والنشر التجاري للبيانات ترخيصاً مدفوعاً: info@datadrivenconstruction.io. الشيفرة مرخصة بموجب Apache-2.0. المرجع هو [LICENSE](./LICENSE) بالإنجليزية.
+
 المستودع بالكامل مرخص بموجب [**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**](https://creativecommons.org/licenses/by-nc/4.0/).
 
 ### ما يُمكنك فعله
 
 | | |
 |---|---|
-| **الاستخدام التجاري** | أنشئ منتجات، SaaS، تطبيقات، API - مجاناً، بدون طلب إذن |
+| **تقديراتك الخاصة** | أعدّ تقديراتك الخاصة مجاناً، بما في ذلك الأعمال المدفوعة: [ADDITIONAL-PERMISSION.md](./ADDITIONAL-PERMISSION.md) |
 | **النسخ والتوزيع** | شارك البيانات بأي صيغة |
 | **التعديل والتكييف** | حوّل، أضف، أنشئ أعمالاً مشتقة |
 | **استخدام AI/ML** | تدريب النماذج، خطوط RAG، التضمينات |
@@ -1314,7 +1316,6 @@ Licensed under CC BY-NC 4.0
 | **تطبيق ويب (التذييل أو "حول")** | `Construction cost data © Artem Boiko / DataDrivenConstruction - CC BY-NC 4.0` |
 | **ورقة علمية** | `Boiko, A. (2025). DDC CWICR - Construction Work Items, Costs & Resources. DataDrivenConstruction.` |
 | **تطبيق جوال / سطح مكتب** | شاشة "حول التطبيق": `Data: DDC CWICR by DataDrivenConstruction (CC BY-NC 4.0)` |
-| **API / SaaS** | توثيق API: `Powered by DDC CWICR (CC BY-NC 4.0) - datadrivenconstruction.io` |
 
 ## دعم المشروع
 

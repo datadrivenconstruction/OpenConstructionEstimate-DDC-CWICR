@@ -19,9 +19,10 @@ All DATA files in this repository are licensed under the
 Creative Commons Attribution-NonCommercial 4.0 International
 License (CC BY-NC 4.0). This means the data is free for
 non-commercial use (research, teaching, evaluation, personal and
-non-profit use) with attribution. Any commercial use requires a
-separate commercial license from DataDrivenConstruction, see
-Section 5.
+non-profit use) with attribution. In addition, ADDITIONAL-PERMISSION.md
+allows free use for your own cost estimates, including commercial
+ones. Any other commercial use requires a separate commercial license
+from DataDrivenConstruction, see Section 5.
 
 What counts as "DATA":
 
@@ -72,7 +73,7 @@ See CITATION.cff for a machine-readable citation.
 Note on earlier releases:
 
   Some of this data (the CIS base) was previously published under
-  Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0). Creative Commons
+  Creative Commons Attribution 4.0 (CC BY 4.0). Creative Commons
   licenses are irrevocable, so copies distributed under CC BY 4.0
   before this change remain under CC BY 4.0. The current and
   future releases are licensed under CC BY-NC 4.0 as stated above.
@@ -138,9 +139,11 @@ author. Contact: info@datadrivenconstruction.io.
 5. COMMERCIAL LICENSING
 ================================================================
 
-CC BY-NC 4.0 does NOT permit commercial use of the DATA. Any use
-in or for a commercial product, service, or paid engagement
-requires a separate commercial license from
+CC BY-NC 4.0 does NOT permit commercial use of the DATA.
+ADDITIONAL-PERMISSION.md permits use for your own cost estimates,
+including paid work for clients. Any other commercial use, in
+particular hosted services for third parties, OEM, resale and
+publication of the DATA, requires a separate commercial license from
 DataDrivenConstruction. A commercial license can cover:
 
   - commercial use of the data in products and services;
@@ -151,8 +154,7 @@ DataDrivenConstruction. A commercial license can cover:
     agreement;
   - regulated-industry compliance documentation.
 
-Free for academia, non-profits, open-source and evaluation use.
-For a commercial license, contact: info@datadrivenconstruction.io.
+Free for non-commercial use under CC BY-NC 4.0. For a commercial license, contact: info@datadrivenconstruction.io.
 
 ================================================================
 6. DATA QUALITY DISCLAIMER
