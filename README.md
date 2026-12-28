@@ -1892,3 +1892,7 @@ If you find this useful, please consider supporting:
 Autodesk®, Revit®, AutoCAD®, and DWG™ are registered trademarks or trademarks of Autodesk, Inc. OpenAI™ is a trademark of OpenAI, Inc. Qdrant is a trademark of Qdrant Solutions GmbH. All other brand names, product names, or trademarks belong to their respective holders.
 
 This project is not affiliated with, endorsed by, or sponsored by Autodesk, OpenAI, Qdrant, or any other trademark holders mentioned above.
+
+---
+
+**Company:** this project is maintained and published by **DataDrivenConstruction UG (haftungsbeschränkt)**, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany, Amtsgericht Mannheim, HRB 761078. Managing director: Artem Boiko. Contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
