@@ -1895,4 +1895,4 @@ This project is not affiliated with, endorsed by, or sponsored by Autodesk, Open
 
 ---
 
-**Company:** this project is maintained and published by **DataDrivenConstruction UG (haftungsbeschränkt)**, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany, Amtsgericht Mannheim, HRB 761078. Managing director: Artem Boiko. Contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
+**Company:** this project is maintained and published by **DataDrivenConstruction UG (haftungsbeschränkt)**, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany, Amtsgericht Mannheim, HRB 761078. Contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
